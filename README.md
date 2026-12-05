@@ -27,7 +27,11 @@ https://raw.githubusercontent.com/yyyyyyyy8/Y111Plugins/main/pluginmaster.json
 
 | 插件 | 内部名 | 版本 |
 | --- | --- | --- |
-| Map Gather | MapGather | 1.3 |
+| Map Gather | MapGather | 1.4 |
+
+### v1.4
+
+- 优化G18采集点
 
 ### v1.3
 
