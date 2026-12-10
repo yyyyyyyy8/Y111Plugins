@@ -27,7 +27,11 @@ https://raw.githubusercontent.com/yyyyyyyy8/Y111Plugins/main/pluginmaster.json
 
 | 插件 | 内部名 | 版本 |
 | --- | --- | --- |
-| Map Gather | MapGather | 1.6 |
+| Map Gather | MapGather | 1.7 |
+
+### v1.7
+
+- 眼力技能按隐藏资源触发；新增诊断日志导出（窗口「导出日志」按钮或 `/mapgather diag`）。
 
 ### v1.6
 
