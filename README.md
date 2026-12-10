@@ -27,7 +27,11 @@ https://raw.githubusercontent.com/yyyyyyyy8/Y111Plugins/main/pluginmaster.json
 
 | 插件 | 内部名 | 版本 |
 | --- | --- | --- |
-| Map Gather | MapGather | 1.5 |
+| Map Gather | MapGather | 1.6 |
+
+### v1.6
+
+- 开始挖图时关闭 OmniToolbox 的雇员模块（AutoRetainer），流程结束后自动恢复。
 
 ### v1.5
 

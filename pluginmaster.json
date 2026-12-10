@@ -8,9 +8,9 @@
     "RepoUrl": "https://github.com/yyyyyyyy8/Y111Plugins",
     "DownloadLinkInstall": "https://github.com/yyyyyyyy8/Y111Plugins/releases/latest/download/MapGather.zip",
     "DownloadLinkUpdate": "https://github.com/yyyyyyyy8/Y111Plugins/releases/latest/download/MapGather.zip",
-    "AssemblyVersion": "1.5.0.0",
+    "AssemblyVersion": "1.6.0.0",
     "ApplicableVersion": "any",
-    "Changelog": "切换角色不再发送 /logout，改由 Lifestream 登出",
+    "Changelog": "开始挖图时关闭 Omni 雇员模块，结束后自动恢复",
     "Tags": [
       "map",
       "gather",
@@ -22,6 +22,6 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "AcceptFeedback": false,
-    "LastUpdate": 1796865089
+    "LastUpdate": 1796866874
   }
 ]
