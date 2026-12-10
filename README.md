@@ -27,7 +27,11 @@ https://raw.githubusercontent.com/yyyyyyyy8/Y111Plugins/main/pluginmaster.json
 
 | 插件 | 内部名 | 版本 |
 | --- | --- | --- |
-| Map Gather | MapGather | 1.4 |
+| Map Gather | MapGather | 1.5 |
+
+### v1.5
+
+- 切换角色不再发送 /logout，改由 Lifestream 登出。
 
 ### v1.4
 
