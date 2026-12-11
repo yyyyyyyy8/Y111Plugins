@@ -27,7 +27,11 @@ https://raw.githubusercontent.com/yyyyyyyy8/Y111Plugins/main/pluginmaster.json
 
 | 插件 | 内部名 | 版本 |
 | --- | --- | --- |
-| Map Gather | MapGather | 1.7 |
+| Map Gather | MapGather | 1.8 |
+
+### v1.8
+
+- 修复切换角色卡在雇员界面；眼力技能等采集状态就绪后再用（开窗后 2 秒内重试）。
 
 ### v1.7
 

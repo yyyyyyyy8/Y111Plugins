@@ -8,9 +8,9 @@
     "RepoUrl": "https://github.com/yyyyyyyy8/Y111Plugins",
     "DownloadLinkInstall": "https://github.com/yyyyyyyy8/Y111Plugins/releases/latest/download/MapGather.zip",
     "DownloadLinkUpdate": "https://github.com/yyyyyyyy8/Y111Plugins/releases/latest/download/MapGather.zip",
-    "AssemblyVersion": "1.7.0.0",
+    "AssemblyVersion": "1.8.0.0",
     "ApplicableVersion": "any",
-    "Changelog": "眼力技能按隐藏资源触发；新增诊断日志导出",
+    "Changelog": "修复切换角色卡在雇员界面；眼力技能等采集状态就绪后再用",
     "Tags": [
       "map",
       "gather",
@@ -22,6 +22,6 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "AcceptFeedback": false,
-    "LastUpdate": 1796940140
+    "LastUpdate": 1796958654
   }
 ]
