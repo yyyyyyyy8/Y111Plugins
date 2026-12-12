@@ -8,9 +8,9 @@
     "RepoUrl": "https://github.com/yyyyyyyy8/Y111Plugins",
     "DownloadLinkInstall": "https://github.com/yyyyyyyy8/Y111Plugins/releases/latest/download/MapGather.zip",
     "DownloadLinkUpdate": "https://github.com/yyyyyyyy8/Y111Plugins/releases/latest/download/MapGather.zip",
-    "AssemblyVersion": "1.8.0.0",
+    "AssemblyVersion": "1.8.1.0",
     "ApplicableVersion": "any",
-    "Changelog": "修复切换角色卡在雇员界面；眼力技能等采集状态就绪后再用",
+    "Changelog": "修复重新登录后卡在 Lifestream 任务、登录后长时间不传送；重新登录不再误报失败",
     "Tags": [
       "map",
       "gather",
@@ -22,6 +22,6 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "AcceptFeedback": false,
-    "LastUpdate": 1796958654
+    "LastUpdate": 1797066802
   }
 ]

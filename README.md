@@ -27,7 +27,11 @@ https://raw.githubusercontent.com/yyyyyyyy8/Y111Plugins/main/pluginmaster.json
 
 | 插件 | 内部名 | 版本 |
 | --- | --- | --- |
-| Map Gather | MapGather | 1.8 |
+| Map Gather | MapGather | 1.8.1 |
+
+### v1.8.1
+
+- 修复重新登录后卡在 Lifestream 任务、登录后长时间不传送；重新登录不再误报「角色选择界面未就绪」。
 
 ### v1.8
 
